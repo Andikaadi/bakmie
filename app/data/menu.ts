@@ -65,13 +65,13 @@ export const menus = [
     gambar: '/images/nasi_kulitkrispi.png',
     deskripsi: 'Kulit ayam crispy gurih dan renyah.'
   },
-  //{
-  //  kategori: 'Nasi',
-  //  nama: 'Nasi Kulit Krispy',
-  //  harga: 'Rp 20.000',
-  //  gambar: '/images/nasi_kulitkrispi.png',
-  //  deskripsi: 'Kulit ayam crispy gurih dan renyah.'
-  //},
+  {
+    kategori: 'Nasi',
+    nama: 'Nasi Kakap Saus Mangga',
+    harga: 'Rp 20.000',
+    gambar: '/images/nasi_kakap.png',
+    deskripsi: 'Nasi dengan topping ikan kakap yang gurih dan saus mangga yang manis.'
+  },
 
   // MINUMAN
 {
