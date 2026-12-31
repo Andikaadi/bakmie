@@ -3,28 +3,28 @@ export const menus = [
   {
     kategori: 'Bakmie',
     nama: 'Bakmie Kampoeng',
-    harga: 'Rp 12.000',
+    harga: 'Rp 13.000',
     gambar: '/images/bakmie_kampoeng.png',
     deskripsi: 'Bakmie ayam khas kampung dengan cita rasa autentik.'
   },
   {
     kategori: 'Bakmie',
     nama: 'Bakmie Kobar',
-    harga: 'Rp 12.000',
+    harga: 'Rp 13.000',
     gambar: '/images/bakmie_kobar.png',
     deskripsi: 'Bakmie pedas gurih dengan sambal spesial.'
   },
   {
     kategori: 'Bakmie',
     nama: 'Bakmie Ayam Jamur',
-    harga: 'Rp 15.000',
+    harga: 'Rp 16.000',
     gambar: '/images/bakmie_jamurayam.png',
     deskripsi: 'Perpaduan ayam dan jamur yang nikmat.'
   },
   {
     kategori: 'Bakmie',
     nama: 'Bakmie Ayam Katsu',
-    harga: 'Rp 17.000',
+    harga: 'Rp 18.000',
     gambar: '/images/bakmie_ayamkatsu.png',
     deskripsi: 'Perpaduan mie yang kenyal dan potongan ayam katsu yang renyah.'
   },
@@ -65,6 +65,13 @@ export const menus = [
     gambar: '/images/nasi_kulitkrispi.png',
     deskripsi: 'Kulit ayam crispy gurih dan renyah.'
   },
+  //{
+  //  kategori: 'Nasi',
+  //  nama: 'Nasi Kulit Krispy',
+  //  harga: 'Rp 20.000',
+  //  gambar: '/images/nasi_kulitkrispi.png',
+  //  deskripsi: 'Kulit ayam crispy gurih dan renyah.'
+  //},
 
   // MINUMAN
 {
@@ -77,14 +84,14 @@ export const menus = [
 {
   kategori: 'Minuman',
   nama: 'Es Teh Tarik',
-  harga: 'Rp 7.000',
+  harga: 'Rp 8.000',
   gambar: '/images/minuman/es_tehtarik.png',
   deskripsi: 'Teh tarik lembut dengan rasa manis yang pas.'
 },
 {
   kategori: 'Minuman',
   nama: 'Es Lemon Tea',
-  harga: 'Rp 7.000',
+  harga: 'Rp 8.000',
   gambar: '/images/minuman/lemon_tea.png',
   deskripsi: 'Perpaduan teh dan lemon yang menyegarkan.'
 },
@@ -158,6 +165,13 @@ export const menus = [
   gambar: '/images/minuman/cappucino.png',
   deskripsi: 'Nikmati perpaduan kopi dan susu yang lembut dengan aroma menggoda.'
 },
+//{
+//  kategori: 'Minuman', //MENU BARU MINUMAN
+//  nama: 'Buttercotch',
+//  harga: 'Rp 12.000',
+//  gambar: '/images/minuman/buttercotch.png',
+//  deskripsi: 'Nikmati perpaduan kopi dan susu yang lembut dengan aroma menggoda.'
+//},
 
 // CAMILAN
 {
