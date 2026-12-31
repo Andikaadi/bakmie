@@ -169,7 +169,7 @@ export const menus = [
   kategori: 'Minuman', //MENU BARU MINUMAN
   nama: 'Buttercotch',
   harga: 'Rp 12.000',
-  gambar: '/images/minuman/buttercotch.jpeg',
+  gambar: '/images/minuman/butterscoth.jpeg',
   deskripsi: 'Nikmati perpaduan kopi dan susu yang lembut dengan aroma menggoda.'
 },
 
