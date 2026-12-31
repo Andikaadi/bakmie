@@ -165,13 +165,13 @@ export const menus = [
   gambar: '/images/minuman/cappucino.png',
   deskripsi: 'Nikmati perpaduan kopi dan susu yang lembut dengan aroma menggoda.'
 },
-//{
-//  kategori: 'Minuman', //MENU BARU MINUMAN
-//  nama: 'Buttercotch',
-//  harga: 'Rp 12.000',
-//  gambar: '/images/minuman/buttercotch.png',
-//  deskripsi: 'Nikmati perpaduan kopi dan susu yang lembut dengan aroma menggoda.'
-//},
+{
+  kategori: 'Minuman', //MENU BARU MINUMAN
+  nama: 'Buttercotch',
+  harga: 'Rp 12.000',
+  gambar: '/images/minuman/buttercotch.jpeg',
+  deskripsi: 'Nikmati perpaduan kopi dan susu yang lembut dengan aroma menggoda.'
+},
 
 // CAMILAN
 {
