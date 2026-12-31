@@ -68,7 +68,7 @@ export const menus = [
   {
     kategori: 'Nasi',
     nama: 'Nasi Kakap Saus Mangga',
-    harga: 'Rp 20.000',
+    harga: 'Rp 22.000',
     gambar: '/images/nasi_kakap.png',
     deskripsi: 'Nasi dengan topping ikan kakap yang gurih dan saus mangga yang manis.'
   },
